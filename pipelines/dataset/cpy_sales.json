@@ -1,0 +1,53 @@
+{
+	"name": "cpy_sales",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_copy_src",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"src_sales": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@dataset().src_sales",
+					"type": "Expression"
+				},
+				"folderPath": "copy-source",
+				"fileSystem": "copy-multifile"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "Product ID",
+				"type": "String"
+			},
+			{
+				"name": "Product",
+				"type": "String"
+			},
+			{
+				"name": "Category",
+				"type": "String"
+			},
+			{
+				"name": "Size",
+				"type": "String"
+			},
+			{
+				"name": "Cost per Box",
+				"type": "String"
+			}
+		]
+	}
+}

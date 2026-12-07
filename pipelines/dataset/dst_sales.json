@@ -1,0 +1,32 @@
+{
+	"name": "dst_sales",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_copy_src",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"dst_sales": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@dataset().dst_sales",
+					"type": "Expression"
+				},
+				"folderPath": "salesfile-destination",
+				"fileSystem": "copy-multifile"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	}
+}
