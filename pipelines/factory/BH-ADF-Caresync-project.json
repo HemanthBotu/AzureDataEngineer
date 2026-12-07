@@ -1,0 +1,16 @@
+{
+	"name": "BH-ADF-Caresync-project",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6e6021e7-5d13-4296-a6e5-516f0a6fd4e4",
+		"tenantId": "91b158f3-61b1-4ee6-9907-1cdae7b1ffef"
+	}
+}
