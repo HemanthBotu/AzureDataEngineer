@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "BH-ADF-Caresync-project"
+		},
+		"LS_copy_src_accountKey": {
+			"value": ""
+		},
+		"LS_copy_src_properties_typeProperties_url": {
+			"value": "https://adfproject1.dfs.core.windows.net/"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
